@@ -25,7 +25,7 @@
   "homepage": "https://gitversion.net",
   "devDependencies": {
     "remark": "^14.0.2",
-    "remark-cli": "^11.0.0",
+    "remark-cli": "^12.0.1",
     "remark-frontmatter": "^4.0.1",
     "remark-heading-gap": "^5.0.1",
     "remark-lint": "^9.1.1",
@@ -53,7 +53,7 @@
     "remark-lint-no-auto-link-without-protocol": "^3.1.1",
     "remark-lint-no-blockquote-without-marker": "^5.1.1",
     "remark-lint-no-consecutive-blank-lines": "^4.1.2",
-    "remark-lint-no-dead-urls": "^1.1.0",
+    "remark-lint-no-dead-urls": "^2.0.1",
     "remark-lint-no-duplicate-definitions": "^3.1.1",
     "remark-lint-no-duplicate-headings": "^3.1.1",
     "remark-lint-no-emphasis-as-heading": "^3.1.1",
